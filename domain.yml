@@ -1,0 +1,21 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - get_metrics
+  - ask_trend
+
+responses:
+  utter_greet:
+    - text: "Hello! I am your analytics chatbot."
+
+  utter_goodbye:
+    - text: "Goodbye!"
+
+  utter_default:
+    - text: "Sorry, I didn’t understand that."
+
+actions:
+  - action_get_metrics
+  - action_show_chart

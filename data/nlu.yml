@@ -1,0 +1,25 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+
+- intent: goodbye
+  examples: |
+    - bye
+    - see you
+
+- intent: get_metrics
+  examples: |
+    - show analytics
+    - give me report
+    - show sales data
+
+- intent: ask_trend
+  examples: |
+    - show chart
+    - visualize data
+    - plot graph
